@@ -1,0 +1,21 @@
+<html>
+    <head>
+
+    </head>
+    <body>
+        <p>a function can access variables define inside the function</p>
+       <button onclick="product()">click me</button>
+       <p id="demo1"></p>
+       <p id="demo2"></p>
+       <script>
+        var b=5;
+        var a=4
+        function product(){
+    
+      document.getElementById("demo1").innerHTML=a*b;
+        }
+         document.getElementById("demo1").innerHTML=a;
+          document.getElementById("demo2").innerHTML=b;
+       </script>
+    </body>
+</html>
